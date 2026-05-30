@@ -5,7 +5,7 @@
  */
 
 const API_BASE = '/api/xfyun/tti';
-const APP_ID = 'c5b1636d';
+const APP_ID = import.meta.env.VITE_XFYUN_APP_ID || '';
 const MODEL_ID = 'xopqwentti20b';
 
 /** 尺寸映射：课件比例 → 讯飞 TTI 支持的分辨率 */

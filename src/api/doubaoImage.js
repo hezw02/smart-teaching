@@ -4,7 +4,7 @@
  */
 
 const API_BASE = '/api/doubao/image';
-const API_KEY = 'f9bd32f4-cc21-47e4-8004-4688d06c21c2';
+const API_KEY = import.meta.env.VITE_DOUBAO_API_KEY || '';
 
 /** 尺寸映射：课件比例 → 豆包支持的尺寸（≥3686400px） */
 const SIZE_MAP = {
